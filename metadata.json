@@ -1,0 +1,8 @@
+{
+  "name": "KDF-LuX",
+  "description": "Orquestador de IA, asistente autónomo, persistente y mejorador de rendimiento de dispositivo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
